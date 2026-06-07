@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mobchat",
+  "version": "1.0.0",
+  "name": "MobChat",
+  "description": "Разговаривай с мобами через Claude AI!",
+  "authors": ["ты"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mobchat/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mobchat.MobChatMod"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
